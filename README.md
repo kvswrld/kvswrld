@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @kvswrld
-- 👀 I’m interested in programming
-- 🌱 I’m currently learning JS and HTML
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in programming and creation of websites
+- 🌱 I’m currently learning JSON, HTML, JavaScript etc.
 - 📫 How to reach me ... ig: @kvswrld.ofc
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: ...
